@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_green">#81C784</color>
+    <color name="accent_amber">#FFD54F</color>
+    <color name="background_light">#121212</color>
+    <color name="text_primary">#EAEAEA</color>
+    <color name="surface_card">#1E1E1E</color>
+    <color name="hero_green">#1F4D2A</color>
+    <color name="chip_selected">#2C3B2F</color>
+    <color name="white">#FFFFFF</color>
+</resources>

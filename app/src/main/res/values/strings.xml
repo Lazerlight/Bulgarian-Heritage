@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Bulgarian Heritage Guide</string>
+    <string name="app_name_bg">Български Наследства</string>
+    <string name="search_hint">Търсене на обект...</string>
+    <string name="visited_empty">Все още няма отбелязани посетени обекти.</string>
+    <string name="show_on_map">Покажи на картата</string>
+    <string name="mark_visited">Отбележи като посетен</string>
+    <string name="remove_from_visited">Премахни от посетени</string>
+    <string name="visit_congrats_message">Браво! „%1$s“ вече е сред посетените ти места. Успех със следващата спирка!</string>
+    <string name="visit_last_object_message">Чудесно — това е последният обект по ред в каталога. Продължи да отбелязваш останалите от меню „Обекти“.</string>
+    <string name="toggle_visited_content_desc">Отбележи или премахни от посетени</string>
+    <string name="back">Назад</string>
+    <string name="category_label">Категория: %1$s</string>
+    <string name="navigation_list">Обекти</string>
+    <string name="navigation_visited">Посетени</string>
+    <string name="read_aloud">Прочети</string>
+    <string name="stop_reading">Спри</string>
+    <string name="tts_not_ready">Аудио функцията не е готова</string>
+    <string name="tts_bg_not_available">Българският глас не е наличен на устройството</string>
+    <string name="tts_en_not_available">Английският глас не е наличен на устройството</string>
+    <string name="hero_title">Открий българското наследство</string>
+    <string name="hero_subtitle">100 национални обекта, истории и посетени места</string>
+    <string name="visited_title">Посетени обекти</string>
+    <string name="visited_subtitle">Твоят личен дневник на маршрута</string>
+    <string name="toggle_audio_play">Пусни аудио</string>
+    <string name="toggle_audio_stop">Спри аудио</string>
+    <string name="category_all">Всички</string>
+    <string name="category_architecture">Архитектура</string>
+    <string name="category_archaeology">Археология</string>
+    <string name="category_nature">Природа</string>
+    <string name="category_art">Изкуство</string>
+    <string name="category_culture">Култура</string>
+    <string name="rating_format">★ %1$.1f</string>
+    <string name="language_menu">Език</string>
+    <string name="empty_title" translatable="false">\u00a0</string>
+    <string name="cd_flag_bulgaria">Превключи на български език</string>
+    <string name="cd_flag_english">Превключи на английски език</string>
+    <string name="language_title">Избор на език</string>
+    <string name="language_bulgarian">Български</string>
+    <string name="language_english">English</string>
+</resources>

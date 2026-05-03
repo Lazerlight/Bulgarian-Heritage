@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bulgarian Heritage Guide</string>
+    <string name="app_name_bg">Bulgarian Heritage</string>
+    <string name="search_hint">Search sites…</string>
+    <string name="visited_empty">No visited sites yet.</string>
+    <string name="show_on_map">Show on map</string>
+    <string name="mark_visited">Mark as visited</string>
+    <string name="remove_from_visited">Remove from visited</string>
+    <string name="visit_congrats_message">Great! “%1$s” is now in your visited list. On to the next stop!</string>
+    <string name="visit_last_object_message">This is the last site in catalog order. Keep marking the rest from the Sites tab.</string>
+    <string name="toggle_visited_content_desc">Mark or unmark as visited</string>
+    <string name="back">Back</string>
+    <string name="category_label">Category: %1$s</string>
+    <string name="navigation_list">Sites</string>
+    <string name="navigation_visited">Visited</string>
+    <string name="read_aloud">Read aloud</string>
+    <string name="stop_reading">Stop</string>
+    <string name="tts_not_ready">Audio is not ready</string>
+    <string name="tts_bg_not_available">Bulgarian voice is not available on this device</string>
+    <string name="tts_en_not_available">English voice is not available on this device</string>
+    <string name="hero_title">Discover Bulgarian heritage</string>
+    <string name="hero_subtitle">100 national sites, stories, and your visited places</string>
+    <string name="visited_title">Visited sites</string>
+    <string name="visited_subtitle">Your personal route log</string>
+    <string name="toggle_audio_play">Play audio</string>
+    <string name="toggle_audio_stop">Stop audio</string>
+    <string name="category_all">All</string>
+    <string name="category_architecture">Architecture</string>
+    <string name="category_archaeology">Archaeology</string>
+    <string name="category_nature">Nature</string>
+    <string name="category_art">Art</string>
+    <string name="category_culture">Culture</string>
+    <string name="rating_format">★ %1$.1f</string>
+    <string name="empty_title" translatable="false">\u00a0</string>
+    <string name="language_menu">Language</string>
+    <string name="cd_flag_bulgaria">Switch to Bulgarian</string>
+    <string name="cd_flag_english">Switch to English</string>
+    <string name="language_title">Choose language</string>
+    <string name="language_bulgarian">Български</string>
+    <string name="language_english">English</string>
+</resources>

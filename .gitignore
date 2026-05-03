@@ -1,0 +1,28 @@
+# --- Build output ---
+build/
+/captures
+.externalNativeBuild
+.cxx
+
+# --- Gradle / Kotlin caches ---
+.gradle/
+.kotlin/
+local.properties
+
+# --- IDE (Android Studio / IntelliJ) ---
+*.iml
+.idea/
+.vscode/
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- Release signing (NEVER commit secrets) ---
+keystore.properties
+*.jks
+*.keystore
+
+# --- Logs / temporary ---
+*.log
+hs_err_pid*

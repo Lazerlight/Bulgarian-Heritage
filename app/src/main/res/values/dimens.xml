@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Extra space below scroll content so bottom buttons clear the system nav bar -->
+    <dimen name="detail_scroll_bottom_inset_extra">12dp</dimen>
+    <!-- Minimum scroll bottom padding if navigation bar insets are not reported -->
+    <dimen name="detail_scroll_bottom_min_padding">56dp</dimen>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_language_bg"
+        android:contentDescription="@string/cd_flag_bulgaria"
+        android:icon="@drawable/ic_flag_bg"
+        android:title="@string/empty_title"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_language_en"
+        android:contentDescription="@string/cd_flag_english"
+        android:icon="@drawable/ic_flag_en"
+        android:title="@string/empty_title"
+        app:showAsAction="always" />
+</menu>
